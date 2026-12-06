@@ -27,10 +27,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-stone-50 text-stone-900">
         <nav className="border-b border-stone-200 bg-white">
           <div className="mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-4">
-            <Link href="/" className="text-sm font-semibold tracking-wide text-stone-900">
+            <Link href="/" className="text-sm font-semibold tracking-wide text-amber-950">
               Hope John Bagaipo
             </Link>
-            <div className="flex gap-6 text-sm font-medium text-stone-600">
+            <div className="flex gap-6 text-sm font-medium text-stone-700">
               <Link href="/" className="transition-colors hover:text-amber-700">Home</Link>
               <Link href="/about" className="transition-colors hover:text-amber-700">About</Link>
               <Link href="/projects" className="transition-colors hover:text-amber-700">Projects</Link>
