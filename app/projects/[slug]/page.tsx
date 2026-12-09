@@ -31,6 +31,7 @@ export default async function ProjectPage({
       <h1 className="text-2xl font-bold">{project.name}</h1>
       <p className="mt-2">{project.description}</p>
       <FavoriteButton />
+      <br></br>
       <Link href="/projects" className="mt-4 inline-block underline">
         Back to projects
       </Link>

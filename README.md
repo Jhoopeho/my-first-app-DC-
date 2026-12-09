@@ -1,13 +1,13 @@
-## Answers
+**Server and Client Components**
 
-1. **Why do we `await params` in Next.js 16?**
+1. **Which of your files are Client Components, and why?**
 
-   In Next.js 16, route parameters may be asynchronous, so I use `await params` before reading values such as the project slug.
+   `app/projects/project-search.tsx`, `app/projects/[slug]/favorite-button.tsx`, `app/projects/error.tsx`, and `components-demo/like-button.tsx` are Client Components. They need typing, clicks, or a retry button to work.
 
-2. **When do `loading.tsx` and `error.tsx` show?**
+2. **Why is your `/projects` page not a Client Component?**
 
-   `loading.tsx` shows a route is waiting for its page content while `error.tsx` shows when that route throws an unexpected error.
+   The `/projects` page gets the project list and displays it. It does not need typing or clicks, so it can stay on the server.
 
-3. **Why must `error.tsx` start with `"use client"`?**
+3. **How does the list get from the server page to the search box?**
 
-   `error.tsx` needs client-side behavior so the Try again button can use `retry` and let the user try again.
+   The page passes the project list to the search box as a prop. The search box filters the list as I type.
